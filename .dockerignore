@@ -1,0 +1,6 @@
+.git
+.idea
+vendor
+.env
+.phpunit.cache
+agent-transcripts
